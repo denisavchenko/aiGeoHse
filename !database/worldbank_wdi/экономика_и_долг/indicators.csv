@@ -1,0 +1,92 @@
+﻿indicator_code,indicator_name,indicator_name_ru,topic,topic_ru,unit,unit_ru,periodicity,source
+NY.GDP.MKTP.KD,GDP (constant 2015 US$),ВВП в постоянных ценах,Economic Policy & Debt: National accounts: US$ at constant 2015 prices: Aggregate indicators,Экономика и долг / национальные счета / постоянные цены 2015 г. (долл. США) / основные показатели,constant 2015 US$,долл. США в постоянных ценах 2015 г.,Annual,"Country official statistics, National Statistical Organizations and/or Central Banks;
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
+Staff estimates, World Bank (WB)"
+NY.GDP.MKTP.CD,GDP (current US$),ВВП в текущих ценах,Economic Policy & Debt: National accounts: US$ at current prices: Aggregate indicators,Экономика и долг / национальные счета / текущие цены (долл. США) / основные показатели,current US$,долл. США в текущих ценах,Annual,"Country official statistics, National Statistical Organizations and/or Central Banks;
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
+Staff estimates, World Bank (WB)"
+NY.GDP.PCAP.KD,GDP per capita (constant 2015 US$),ВВП на душу населения в постоянных ценах,Economic Policy & Debt: National accounts: US$ at constant 2015 prices: Aggregate indicators,Экономика и долг / национальные счета / постоянные цены 2015 г. (долл. США) / основные показатели,constant 2015 US$,долл. США в постоянных ценах 2015 г.,Annual,"Country official statistics, National Statistical Organizations and/or Central Banks;
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
+Staff estimates, World Bank (WB)"
+NY.GDP.PCAP.CD,GDP per capita (current US$),ВВП на душу населения в текущих ценах,Economic Policy & Debt: National accounts: US$ at current prices: Aggregate indicators,Экономика и долг / национальные счета / текущие цены (долл. США) / основные показатели,current US$,долл. США в текущих ценах,Annual,"Country official statistics, National Statistical Organizations and/or Central Banks;
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
+Staff estimates, World Bank (WB)"
+NY.GDP.PCAP.PP.KD,"GDP per capita, PPP (constant 2021 international $)",ВВП на душу населения по ППС в постоянных ценах,Economic Policy & Debt: Purchasing power parity,Экономика и долг / паритет покупательной способности,Constant 2021 international $,"междунар. долл. по ППС, постоянные цены 2021 г.",Annual,"International Comparison Program (ICP), World Bank (WB), uri: https://www.worldbank.org/en/programs/icp/data, note: This information is for ICP’s PPPs utilized in WDI, publisher: International Comparison Program (ICP), date accessed: May 30, 2024, date published: May 30, 2024;
+The Eurostat PPP Programme, Eurostat (ESTAT), uri: https://ec.europa.eu/eurostat/databrowser/explore/all/all_themes, publisher: Eurostat;
+The OECD PPP Programme, Organisation for Economic Co-operation and Development (OECD), uri: https://data-explorer.oecd.org/, publisher: OECD;
+Staff estimates, World Bank (WB);
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
+World Economic Outlook database, International Monetary Fund (IMF)"
+NY.GDP.PCAP.PP.CD,"GDP per capita, PPP (current international $)",ВВП на душу населения по ППС в текущих ценах,Economic Policy & Debt: Purchasing power parity,Экономика и долг / паритет покупательной способности,Current international $,междунар. долл. по ППС в текущих ценах,Annual,"International Comparison Program (ICP), World Bank (WB), uri: https://www.worldbank.org/en/programs/icp/data, note: This information is for ICP’s PPPs utilized in WDI, publisher: International Comparison Program (ICP), date accessed: May 30, 2024, date published: May 30, 2024;
+The Eurostat PPP Programme, Eurostat (ESTAT), uri: https://ec.europa.eu/eurostat/databrowser/explore/all/all_themes, publisher: Eurostat;
+The OECD PPP Programme, Organisation for Economic Co-operation and Development (OECD), uri: https://data-explorer.oecd.org/, publisher: OECD;
+Staff estimates, World Bank (WB);
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
+World Economic Outlook database, International Monetary Fund (IMF)"
+NY.GNP.ATLS.CD,"GNI, Atlas method (current US$)",ВНД (метод Атласа),Economic Policy & Debt: National accounts: Atlas GNI & GNI per capita,Экономика и долг / национальные счета / ВНД (метод Атласа),current US$,долл. США в текущих ценах,Annual,"Country official statistics, National Statistical Organizations and/or Central Banks;
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
+Staff estimates, World Bank (WB)"
+NY.GNP.PCAP.CD,"GNI per capita, Atlas method (current US$)",ВНД на душу населения (метод Атласа),Economic Policy & Debt: National accounts: Atlas GNI & GNI per capita,Экономика и долг / национальные счета / ВНД (метод Атласа),current US$,долл. США в текущих ценах,Annual,"Country official statistics, National Statistical Organizations and/or Central Banks;
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
+Staff estimates, World Bank (WB)"
+NY.GNP.PCAP.PP.CD,"GNI per capita, PPP (current international $)",ВНД на душу населения по ППС,Economic Policy & Debt: Purchasing power parity,Экономика и долг / паритет покупательной способности,Current international $,междунар. долл. по ППС в текущих ценах,Annual,"International Comparison Program (ICP), World Bank (WB), uri: https://www.worldbank.org/en/programs/icp/data, note: This information is for ICP’s PPPs utilized in WDI, publisher: International Comparison Program (ICP), date accessed: May 30, 2024, date published: May 30, 2024;
+The Eurostat PPP Programme, Eurostat (ESTAT), uri: https://ec.europa.eu/eurostat/databrowser/explore/all/all_themes, publisher: Eurostat;
+The OECD PPP Programme, Organisation for Economic Co-operation and Development (OECD), uri: https://data-explorer.oecd.org/, publisher: OECD;
+Staff estimates, World Bank (WB);
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
+World Economic Outlook database, International Monetary Fund (IMF)"
+NE.GDI.TOTL.ZS,Gross capital formation (% of GDP),Валовое накопление капитала,Economic Policy & Debt: National accounts: Shares of GDP & other,Экономика и долг / национальные счета / структура ВВП,% of GDP,% ВВП,Annual,"Country official statistics, National Statistical Organizations and/or Central Banks;
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
+Staff estimates, World Bank (WB)"
+NY.GDS.TOTL.ZS,Gross domestic savings (% of GDP),Валовые внутренние сбережения,Economic Policy & Debt: National accounts: Shares of GDP & other,Экономика и долг / национальные счета / структура ВВП,% of GDP,% ВВП,Annual,"Country official statistics, National Statistical Organizations and/or Central Banks;
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
+Staff estimates, World Bank (WB)"
+DT.DOD.DECT.GN.ZS,External debt stocks (% of GNI),Внешний долг,Economic Policy & Debt: External debt: Debt ratios & other items,Экономика и долг / внешний долг / долговые коэффициенты,% of GNI,% ВНД,Annual,"International Debt Statistics, World Bank (WB)"
+BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",Денежные переводы физических лиц (полученные),Economic Policy & Debt: Balance of payments: Current account: Transfers,Экономика и долг / платёжный баланс / текущий счёт / трансферты,% of GDP,% ВВП,Annual,"Staff estimates, World Bank (WB);
+IMF balance of payments data, International Monetary Fund (IMF);
+World Bank GDP estimates, World Bank (WB);
+OECD GDP estimates, Organisation for Economic Co-operation and Development (OECD)"
+NV.IND.MANF.ZS,"Manufacturing, value added (% of GDP)",Добавленная стоимость обрабатывающей промышленности,Economic Policy & Debt: National accounts: Shares of GDP & other,Экономика и долг / национальные счета / структура ВВП,% of GDP,% ВВП,Annual,"Country official statistics, National Statistical Offices (NSOs);
+National Accounts data files, Central Banks;
+Staff estimates, World Bank (WB)"
+NV.IND.TOTL.ZS,"Industry (including construction), value added (% of GDP)",Добавленная стоимость промышленности (включая строительство),Economic Policy & Debt: National accounts: Shares of GDP & other,Экономика и долг / национальные счета / структура ВВП,% of GDP,% ВВП,Annual,"Country official statistics, National Statistical Offices (NSOs);
+National Accounts data files, Central Banks;
+Staff estimates, World Bank (WB)"
+NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing, value added (% of GDP)","Добавленная стоимость сельского хозяйства, лесного хозяйства и рыболовства",Economic Policy & Debt: National accounts: Shares of GDP & other,Экономика и долг / национальные счета / структура ВВП,% of GDP,% ВВП,Annual,"Country official statistics, National Statistical Organizations and/or Central Banks;
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
+Staff estimates, World Bank (WB)"
+NV.SRV.TOTL.ZS,"Services, value added (% of GDP)",Добавленная стоимость сферы услуг,Economic Policy & Debt: National accounts: Shares of GDP & other,Экономика и долг / национальные счета / структура ВВП,% of GDP,% ВВП,Annual,"Country official statistics, National Statistical Offices (NSOs);
+National Accounts data files, Central Banks;
+Staff estimates, World Bank (WB)"
+NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),Импорт товаров и услуг,Economic Policy & Debt: National accounts: Shares of GDP & other,Экономика и долг / национальные счета / структура ВВП,% of GDP,% ВВП,Annual,"Country official statistics, National Statistical Offices (NSOs);
+National Accounts data files, Central Banks;
+Staff estimates, World Bank (WB)"
+NE.CON.TOTL.ZS,Final consumption expenditure (% of GDP),Конечное потребление,Economic Policy & Debt: National accounts: Shares of GDP & other,Экономика и долг / национальные счета / структура ВВП,% of GDP,% ВВП,Annual,"Country official statistics, National Statistical Organizations and/or Central Banks;
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
+Staff estimates, World Bank (WB)"
+FI.RES.TOTL.CD,"Total reserves (includes gold, current US$)",Международные резервы (включая золото),Economic Policy & Debt: Balance of payments: Reserves & other items,Экономика и долг / платёжный баланс / резервы,current US$,долл. США в текущих ценах,Annual,"International Financial Statistics database, International Monetary Fund (IMF)"
+BX.KLT.DINV.WD.GD.ZS,"Foreign direct investment, net inflows (% of GDP)",Прямые иностранные инвестиции (чистый приток),Economic Policy & Debt: Balance of payments: Capital & financial account,Экономика и долг / платёжный баланс / капитальный и финансовый счёт,% of GDP,% ВВП,Annual,"International Financial Statistics and Balance of Payments databases, International Monetary Fund (IMF);
+International Debt Statistics, World Bank (WB);
+World Bank GDP estimates, World Bank (WB);
+OECD GDP estimates, Organisation for Economic Co-operation and Development (OECD)"
+BN.CAB.XOKA.GD.ZS,Current account balance (% of GDP),Сальдо текущего счёта платёжного баланса,Economic Policy & Debt: Balance of payments: Current account: Balances,Экономика и долг / платёжный баланс / текущий счёт / сальдо,% of GDP,% ВВП,Annual,"Balance of Payments Statistics Yearbook and data files, International Monetary Fund (IMF);
+World Development Indicators Database, World Bank (WB);
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD)"
+NY.GDP.MKTP.KD.ZG,GDP growth (annual %),Темп роста ВВП,Economic Policy & Debt: National accounts: Growth rates,Экономика и долг / национальные счета / темпы роста,annual %,% в год,Annual,"Country official statistics, National Statistical Organizations and/or Central Banks;
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
+Staff estimates, World Bank (WB)"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),Темп роста ВВП на душу населения,Economic Policy & Debt: National accounts: Growth rates,Экономика и долг / национальные счета / темпы роста,annual %,% в год,Annual,"Country official statistics, National Statistical Organizations and/or Central Banks;
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
+Staff estimates, World Bank (WB)"
+NV.IND.TOTL.KD.ZG,"Industry (including construction), value added (annual % growth)",Темп роста добавленной стоимости промышленности,Economic Policy & Debt: National accounts: Growth rates,Экономика и долг / национальные счета / темпы роста,annual %,% в год,Annual,"Country official statistics, National Statistical Offices (NSOs);
+National Accounts data files, Central Banks;
+Staff estimates, World Bank (WB)"
+NV.AGR.TOTL.KD.ZG,"Agriculture, forestry, and fishing, value added (annual % growth)","Темп роста добавленной стоимости сельского хозяйства, лесного хозяйства и рыболовства",Economic Policy & Debt: National accounts: Growth rates,Экономика и долг / национальные счета / темпы роста,annual %,% в год,Annual,"Country official statistics, National Statistical Organizations and/or Central Banks;
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
+Staff estimates, World Bank (WB)"
+NV.SRV.TOTL.KD.ZG,"Services, value added (annual % growth)",Темп роста добавленной стоимости сферы услуг,Economic Policy & Debt: National accounts: Growth rates,Экономика и долг / национальные счета / темпы роста,annual %,% в год,Annual,"Country official statistics, National Statistical Offices (NSOs);
+National Accounts data files, Central Banks;
+Staff estimates, World Bank (WB)"
+NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),Экспорт товаров и услуг,Economic Policy & Debt: National accounts: Shares of GDP & other,Экономика и долг / национальные счета / структура ВВП,% of GDP,% ВВП,Annual,"Country official statistics, National Statistical Offices (NSOs);
+National Accounts data files, Central Banks;
+Staff estimates, World Bank (WB)"

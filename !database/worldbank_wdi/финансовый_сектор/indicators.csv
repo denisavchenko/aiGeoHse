@@ -1,0 +1,13 @@
+﻿indicator_code,indicator_name,indicator_name_ru,topic,topic_ru,unit,unit_ru,periodicity,source
+FP.CPI.TOTL,Consumer price index (2010 = 100),Индекс потребительских цен,Financial Sector: Exchange rates & prices,Финансовый сектор / курсы и цены,index (2010 = 100),индекс (2010 = 100),Annual,"International Financial Statistics database, International Monetary Fund (IMF)"
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",Инфляция (индекс потребительских цен),Financial Sector: Exchange rates & prices,Финансовый сектор / курсы и цены,annual %,% в год,Annual,"International Financial Statistics database, International Monetary Fund (IMF)"
+NY.GDP.DEFL.KD.ZG,"Inflation, GDP deflator (annual %)",Инфляция по дефлятору ВВП,Financial Sector: Exchange rates & prices,Финансовый сектор / курсы и цены,annual %,% в год,Annual,"Country official statistics, National Statistical Offices (NSOs);
+National Accounts data files, Central Banks;
+Staff estimates, World Bank (WB)"
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),Кредиты частному сектору,Financial Sector: Assets,Финансовый сектор / активы,% of GDP,% ВВП,Annual,"International Financial Statistics database, International Monetary Fund (IMF);
+World Development Indicators Database, World Bank (WB);
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD)"
+PA.NUS.FCRF,"Official exchange rate (LCU per US$, period average)",Официальный обменный курс,Financial Sector: Exchange rates & prices,Финансовый сектор / курсы и цены,LCU per US$,единиц национальной валюты за 1 долл. США,Annual,"International Financial Statistics database, International Monetary Fund (IMF)"
+FM.LBL.BMNY.GD.ZS,Broad money (% of GDP),Широкая денежная масса,Financial Sector: Monetary holdings (liabilities),Финансовый сектор / денежная масса,% of GDP,% ВВП,Annual,"International Financial Statistics database, International Monetary Fund (IMF);
+World Development Indicators Database, World Bank (WB);
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD)"
