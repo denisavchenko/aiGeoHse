@@ -62,7 +62,7 @@ class YearsSeries:
     unit: str
     place_id: str
     place_name: str
-    points: list = field(default_factory=list)
+    year_values: list = field(default_factory=list)
 
 #Вытаскивание значения ключа и его ранга
 @dataclass
