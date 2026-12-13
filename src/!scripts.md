@@ -9,3 +9,4 @@ src/
     polygons.py               создание полигонов к карте
     geojson.py                GeoJSON для Leaflet
     specs.py                  спеки для карты и графиков
+    resolve.py                GeoJSON и графики для веба
